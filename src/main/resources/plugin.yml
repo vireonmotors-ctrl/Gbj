@@ -1,0 +1,18 @@
+name: AdmKit
+version: 2.0.0
+main: com.admkit.AdmKit
+api-version: '1.21'
+description: Kit admin com menu em abas, itens OP, Orbital Strike Cannon e X-Ray.
+commands:
+  adm:
+    description: Abre o menu do AdmKit.
+    usage: /adm [todas|xray]
+    permission: admkit.use
+  orbital:
+    description: Recebe a vara Orbital Strike Cannon.
+    usage: /orbital
+    permission: admkit.use
+permissions:
+  admkit.use:
+    description: Permite usar o AdmKit e seus itens
+    default: op
